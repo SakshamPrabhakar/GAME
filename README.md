@@ -184,17 +184,7 @@ Contributions are welcome! Here are some ways you can help:
 - **Mobile Optimization**: Touch-first design principles
 - **Performance**: Optimized for smooth gameplay across devices
 
-## 📞 Support
 
-If you encounter any issues or have questions:
 
-1. Check this README for troubleshooting steps
-2. Review the browser console for error messages
-3. Test in different browsers to isolate issues
-4. Create an issue report with detailed information
 
----
 
-**Enjoy hunting mice with your cat!** 🐱🎯
-
-*Last updated: December 2024*
